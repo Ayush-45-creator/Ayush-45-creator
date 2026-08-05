@@ -2,7 +2,117 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0F2027,50:203A43,100:2C5364&text=Ayush%20Bhosale&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Machine%20Learning%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20"/>
 
+</div><div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0F2027,50:203A43,100:2C5364&text=Ayush%20Bhosale&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Machine%20Learning%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20"/>
+
 </div>
+
+<div align="center">
+
+# 👋 Hello, I'm Ayush Bhosale
+
+### 🚀 Building Intelligent Software with Artificial Intelligence
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=900&color=00F7FF&lines=Artificial+Intelligence+Engineer;Machine+Learning+Developer;Full+Stack+Developer;Open+Source+Contributor;Computer+Vision+Enthusiast;Generative+AI+Explorer;Always+Learning+New+Things"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/Ayush-45-creator">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/www.linkedin.com/in/ayush-bhosale-0ab131283">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="YOUR_PORTFOLIO">
+<img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=googlechrome"/>
+</a>
+
+<a href="mailto:bhosaleayush31@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blueviolet)
+
+![](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge)
+
+![](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge)
+
+</div>
+
+---
+
+# 💫 About Me
+
+<img align="right" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+
+```yaml
+Name: Ayush Bhosale
+
+Education:
+   B.Tech Artificial Intelligence & Machine Learning
+
+College:
+   Gharda Institute of Technology
+
+Location:
+   Maharashtra, India
+
+Interests:
+   Artificial Intelligence
+   Machine Learning
+   Computer Vision
+   Full Stack Development
+   Open Source
+
+Currently Learning:
+   Large Language Models
+   LangChain
+   Retrieval Augmented Generation
+   Cloud Deployment
+
+Looking For:
+   Software Development Internship
+   AI/ML Internship
+```
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 Building AI Applications
+- 🧠 Learning LLMs & RAG
+- 💻 Full Stack Development
+- 📈 Competitive Programming
+- 🌍 Open Source Contribution
+
+---
+
+# ⚡ Fun Fact
+
+> **"I believe Artificial Intelligence isn't here to replace developers; it's here to make developers unstoppable."**
+
+---
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github_dark"/>
+
+</div>
+
+---
 
 <div align="center">
 
