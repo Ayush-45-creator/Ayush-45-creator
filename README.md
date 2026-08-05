@@ -106,16 +106,4 @@ Looking For:
 
 ---
 
-🛠️ Technology Stack
-Languages & Frameworks
-Database & Cloud
-💻 Featured Projects
-AI Video Summarization & Quiz Generation: Leveraging LLMs and AWS infrastructure to extract highlights and generate interactive quizzes from educational content.
 
-Smart Visitor Pre-Authorization System: A digital management application designed for industrial facilities to streamline visitor registration, workflow implementation, and safety training.
-
-Bank Loan Approval Prediction: An in-depth predictive modeling case study and data analysis project for the financial sector.
-
-📈 GitHub Analytics
-⚡ Fun Fact
-"I believe Artificial Intelligence isn't here to replace developers; it's here to make developers unstoppable."
