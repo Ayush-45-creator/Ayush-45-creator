@@ -1,18 +1,111 @@
-# 💫 About Me:
-👨‍💻 About Me :<br><br>🛠️ I’m currently working on<br>Full Stack web development projects, portfolio-based applications, and real-world software solutions using modern technologies.<br><br>🤝 I’m looking to collaborate on<br>Web development projects, startup ideas, open-source contributions, and scalable application development.<br><br>🧩 I’m looking for help with<br>Advanced backend optimization, cloud deployment best practices, and production-level system architecture.<br><br>🌱 I’m currently learning<br>Advanced Full Stack Development, AI & Machine Learning concepts, and improving performance-driven application design.<br><br>💬 Ask me about<br>HTML, CSS, JavaScript, React, Node.js, MongoDB, Git & GitHub, deployment on Vercel, and building professional portfolios.<br><br>⚡ Fun fact<br>I believe consistency beats talent — I focus on building, learning, and improving every single day.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0F2027,50:203A43,100:2C5364&text=Ayush%20Bhosale&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Machine%20Learning%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_ayushhh_32) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Ayush Bhosale) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@15Bhosale) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhosaleayush31@gmail.com) 
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ayush-45-creator&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Ayush-45-creator&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-45-creator&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+
+# 👋 Hello, I'm Ayush Bhosale
+
+### 🚀 Building Intelligent Software with Artificial Intelligence
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=900&color=00F7FF&lines=Artificial+Intelligence+Engineer;Machine+Learning+Developer;Full+Stack+Developer;Open+Source+Contributor;Computer+Vision+Enthusiast;Generative+AI+Explorer;Always+Learning+New+Things"/>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Ayush-45-creator&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="YOUR_PORTFOLIO">
+<img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=googlechrome"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blueviolet)
+
+![](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge)
+
+![](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge)
+
+</div>
+
+---
+
+# 💫 About Me
+
+<img align="right" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+
+```yaml
+Name: Ayush Bhosale
+
+Education:
+   B.Tech Artificial Intelligence & Machine Learning
+
+College:
+   Gharda Institute of Technology
+
+Location:
+   Maharashtra, India
+
+Interests:
+   Artificial Intelligence
+   Machine Learning
+   Computer Vision
+   Full Stack Development
+   Open Source
+
+Currently Learning:
+   Large Language Models
+   LangChain
+   Retrieval Augmented Generation
+   Cloud Deployment
+
+Looking For:
+   Software Development Internship
+   AI/ML Internship
+```
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 Building AI Applications
+- 🧠 Learning LLMs & RAG
+- 💻 Full Stack Development
+- 📈 Competitive Programming
+- 🌍 Open Source Contribution
+
+---
+
+# ⚡ Fun Fact
+
+> **"I believe Artificial Intelligence isn't here to replace developers; it's here to make developers unstoppable."**
+
+---
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github_dark"/>
+
+</div>
+
+---
